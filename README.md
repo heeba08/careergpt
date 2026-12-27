@@ -6,7 +6,6 @@ The application provides career recommendations, skill development guidance, an 
 
 ## Features
 
-- **Career Assessment:** Explore career paths based on user interests and preferences.
 - **Career Recommendations:** Discover potential roles and relevant skills.
 - **Personalized Roadmap:** View a structured 18-month career preparation plan.
 - **Weekly Action Plans:** Break long-term goals into manageable tasks.
